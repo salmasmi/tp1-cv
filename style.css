@@ -1,0 +1,111 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --couleur-principale: #5b4b8a;
+    --couleur-fond:#f5f3fa;
+    --couleur-texte:#333333;
+    --couleur-blanche:#ffffff;
+    --couleur-bordure:#dddddd;
+
+    --espace-1:0.5rem;
+    --espace-2:1rem;
+    --espace-3:1.5rem;
+    --espace-4:2rem;
+
+    --arrondi:0.75rem;
+}
+body{
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: var(--espace-2);
+}
+.cv{
+    max-width: 65rem;
+    margin: 0 auto;
+}
+.cv__entete{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap: var(--espace-3);
+
+    background: var(--couleur-blanche);
+    padding:var(--espace-4);
+    border-radius: var(--arrondi);
+    margin-bottom: var(--espace-3);
+    text-align: center;
+}
+.cv__identite{
+    flex: 1;
+}
+.cv__entete h1{
+    color: var(--couleur-principale);
+    font-size: 2rem;
+}
+.cv__photo{
+    width: 9rem;
+    height: 9rem;
+    object-fit:cover;
+    border-radius: 50%;
+}
+.cv__contenu{
+    display: flex;
+    flex-direction:column;
+    gap: var(--espace-3);
+}
+.cv__section{
+    background-color: var(--couleur-blanche);
+    padding: var(--espace-3);
+    border-radius: var(--arrondi);
+}
+.cv__section h2{
+    color: var(--couleur-principale);
+    margin-bottom: var(--espace-2);
+    border-bottom: 2px solid var(--couleur-bordure);
+}
+.competences__liste{
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espace-2);
+    list-style: none;
+}
+.competences__item{
+    background-color: var(--couleur-fond);
+    padding: var(--espace-1) var(--espace-2);
+    border-radius: var(--arrondi);
+}
+.cv__pied{
+    text-align: center;
+    padding: var(--espace-3);
+}
+.cv__pied a{
+    color: var(--couleur-principale);
+    margin: var(--espace-1);
+}
+a:focus-visible{
+    outline:3px solide var(--couleur-principale);
+    outline-offset: 3px;
+
+}
+@media(min-width:768px){
+    
+    .cv__entete{
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .cv__contenu{
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .cv__section{
+        flex:1 1 calc(50% - var(--espace-3)) ;
+    }
+
+}

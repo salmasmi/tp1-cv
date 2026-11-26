@@ -6,18 +6,20 @@
     <title>Mon CV</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header>
+<body class="cv">
+    <header class="cv__entete">
+        <div class="cv__identite">
        <h1>SALMA SMIMIH</h1> 
        <P> Etudiante en DMN</P>
-       <img src="photo.png" alt="Photo de Salma">
        <ul>
-        <li><a href="mailto:salmasmimih7@gmail.com">Email</a></li>
-        <li><a href="tel:+212773778559">Telephone</a></li>
+        <li><a href="mailto:salmasmimih7@gmail.com">salmasmimih7@gmail.com</a></li>
+        <li><a href="tel:+212773778559">+212773778559</a></li>
        </ul>
+    </div>
+       <img class="cv__photo" src="photo.png" alt="Photo de Salma">
     </header>
-    <main>
-        <section>
+    <main class="cv__contenu">
+        <section class="cv__section">
             <h2>Profil</h2>
             <p>
                 Je suis une étudiante en informatique,
@@ -25,42 +27,46 @@
                 Je suis sérieuse, motivée et dynamique.
             </p>
         </section>
-        <section>
+        <section class="cv__section">
             <h2>Formation</h2>
             <article>
                 <h3>Bac+2 Gestion des Réseaux et Sécurité </h3>
-                <p>École Supérieure de Technologie</p>
                 <time datetime="2026-06">Juin 2026</time>
+                <p>École Supérieure de Technologie</p>
+                
 
                 <h3>Bac+3 Developement des Madias Numeriques </h3>
-                <p>École Supérieure de Technologie</p>
                 <time datetime="2026-11">November 2026 (En cours)</time>
+                <p>École Supérieure de Technologie</p>
+                
             </article>
         </section>
-        <section>
+        <section class="cv__section">
             <h2>Expériences</h2>
             <article>
                 <h3>Stage D'Initiation</h3>
+                <time datetime="2025-06">Juin 2025</time>
                 <p>Observation de la surveillance et de l'analyse de 
                     la sécuritéà l'aide de technologies IDS, NIDS et HIDS.</p>
-                    <time datetime="2025-06">Juin 2025</time>
+                    
                 <h3>Stage Technique</h3>
+                <time datetime="2026-05">13 April 2026 - 8 June 2026</time>
                 <p>Cybersecurity & System Security Monitoring Intern (Wazuh)</p>
-                    <time datetime="2026-05">13 April 2026 - 8 June 2026</time>
+                    
 
             </article>
         </section>
-        <section>
+        <section class="cv__section">
             <h2>Compétences</h2>
             <ul>
-                <li>Programmation : Python, C,Java</li>
-                <li>Développement web : HTML,CSS</li>
-                <li>Systèmes d'exploitation : Linux,Windows</li>
-                <li>Réseaux informatiques : TCP/IP,adressage IP, routage,commutation (switching)</li>
-                <li>Surveillance de la sécurité :Wazuh, IDS / NIDS / HIDS</li>
+                <li class="competences__item">Programmation : Python, C,Java</li>
+                <li class="competences__item">Développement web : HTML,CSS</li>
+                <li class="competences__item">Systèmes d'exploitation : Linux,Windows</li>
+                <li class="competences__item">Réseaux informatiques : TCP/IP,adressage IP, routage,commutation (switching)</li>
+                <li class="competences__item">Surveillance de la sécurité :Wazuh, IDS / NIDS / HIDS</li>
             </ul>
         </section>
-        <section>
+        <section class="cv__section">
             <h2>Langues</h2>
             <ul>
                 <li>Arabe</li>
@@ -69,9 +75,9 @@
             </ul>
         </section>
     </main>
-    <footer>
+    <footer class="cv_pied">
         <p>Mes réseaux professionnels :</p>
-        <a href="">GitHub</a>
+        <a href="https://github.com/salmasmi">GitHub</a>
         <a href="">LinkedIn</a>
     </footer>
 </body>
