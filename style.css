@@ -88,7 +88,7 @@ body{
     margin: var(--espace-1);
 }
 a:focus-visible{
-    outline:3px solide var(--couleur-principale);
+    outline:3px solid var(--couleur-principale);
     outline-offset: 3px;
 
 }
